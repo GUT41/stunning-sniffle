@@ -8,6 +8,11 @@
 - Offline capability with local SQLite storage, plus optional online quote API
 - Simple, accessible UI designed for quick interactions and low friction
 
+
+## User Manual
+
+For end-user instructions, see [USER_MANUAL.md](USER_MANUAL.md).
+
 ---
 
 ## Project Overview
